@@ -1,0 +1,6 @@
+{
+  "name": "Aarohi",
+  "description": "A voice wellbeing companion that notices how your voice changes from your own usual and explains what it found.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
